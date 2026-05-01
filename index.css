@@ -1,0 +1,119 @@
+@font-face {
+    font-family: 'Figtree';
+    src: url(assets/fonts/Figtree-VariableFont_wght.ttf);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--yellow);
+    font-family: 'Figtree';
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    display: flex;
+    background-color: var(--white);
+    width: 384px;
+    flex-direction: column;
+    padding: 24px;
+    gap: 24px;
+    align-items: flex-start;
+    border-radius: 20px;
+    width: min-content;
+    border: solid 1px var(--gray-950);
+    box-shadow: black 8px 8px;
+}
+
+.preview {
+    height: 200;
+    border-radius: 10px;
+}
+
+.badge {
+    background-color: var(--yellow);
+    padding: 4px 12px;
+    border-radius: 4px;
+    color: var(--gray-950);
+}
+
+.publish-date {
+    color: var(--gray-950)
+}
+
+.article-title {
+    margin: 0;
+    color: var(--gray-950);
+}
+
+.article-title:hover {
+    color: var(--yellow);
+    cursor: pointer;
+}
+
+.article-description {
+    margin: 0;
+    color: var(--gray-500);
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.author-avatar {
+    width: 32px;
+    height: 32px;
+}
+
+.author-name {
+    color: var(--gray-950);
+}
+
+/* Color variables */
+:root {
+    --yellow: #F4D04E;
+    --gray-950: #111111;
+    --gray-500: #6B6B6B;
+    --white: #FFFFFF;
+}
+
+/* Text presets */
+.text-preset-1 {
+    font-weight: 800;
+    font-size: 24px;
+    line-height: 150%;
+    letter-spacing: 0px;
+}
+
+.text-preset-2 {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 0px;
+}
+
+.text-preset-3 {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0px;
+}
+
+.text-preset-3-bold {
+    font-weight: 800;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0px;
+}
